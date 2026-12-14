@@ -6,6 +6,7 @@
 | 경로 | 한 줄 요약 | 읽을 때 |
 | --- | --- | --- |
 | `agent-docs/current-status.md` | 활성 작업·단계·다음 행동의 짧은 인계 상태 | 모든 새 세션 시작 시 (인덱스 없이 직접 접근) |
+| [agent-docs/DASHBOARD.md](DASHBOARD.md) | 사용자용 작업 흐름·산출물·검증 요약 | 전체 진행 상황과 필요한 결정을 확인할 때 |
 | `agent-docs/plans/TEMPLATE.md` | 복합 작업 단계·완료 조건·최종 검증용 템플릿 | 새 복합 작업 계획을 생성할 때 |
 | `agent-docs/plans/<task-id>.md` | 각 장기 작업의 실제 계획·검증·인계 상태 | 해당 작업을 수행·재개할 때; 경로는 `current-status.md`를 참조 |
 | `agent-docs/decisions.md` | 오래 영향을 주는 주요 선택과 이유 | 선택 이유나 기존 제약을 확인할 때 |
